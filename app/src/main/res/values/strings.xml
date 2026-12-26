@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">GlucoLock (SIBIONICS)</string>
+    <string name="widget_name">SIBIONICS Glucose Gadget</string>
+    <string name="widget_description">Live blood glucose number, trend arrow, color range, and 3-hour sparkline from SIBIONICS.</string>
+    <string name="listener_service_label">GlucoLock SIBIONICS Notification Reader</string>
+    <string name="accessibility_service_label">GlucoLock SIBIONICS Live Screen Reader</string>
+    <string name="accessibility_service_description">Reads your live blood glucose reading directly from the SIBIONICS app screen or SIBIONICS widget on your phone (100% offline, never reads other apps) to display it on your Lock Screen.</string>
+</resources>
